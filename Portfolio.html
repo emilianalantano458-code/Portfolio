@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            background: #f4f4f4;
+        }
+        a {
+            display: inline-block;
+            margin: 10px 15px;
+            font-size: 18px;
+            text-decoration: none;
+            color: #333;
+            padding: 8px 15px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        a:hover {
+            background: #007bff;
+            color: white;
+        }
+        section {
+            width: 80%;
+            max-width: 600px;
+            margin: 50px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            text-align: left;
+        }
+        h2 {
+            text-align: center;
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <h1>Emiliana Lantano Portfolio</h1>
+    <h3>I'm a 4th Year BS Computer Engineering student</h3>
+    <br>
+    <a href="https://htmlpreview.github.io/?https://github.com/emilianalantano458-code/My-movies/blob/main/yana3movies.html" target="_blank">The Best Drama's Project</a>
+    <a href="https://htmlpreview.github.io/?https://github.com/emilianalantano458-code/birthday-invitation/blob/main/yanainvitation.html" target="_blank">Invite Birthday's Project</a>
+    <a href="#about">About Me</a>
+    <a href="#contact">Contact Me</a>
+    <section id="about" style="display:none; width:80%; max-width:600px; margin:50px auto; background:white; padding:25px; border-radius:12px; box-shadow:0 3px 8px rgba(0,0,0,0.15); text-align:left;">
+        <h2>About Me</h2>
+        <p><strong>About Me:</strong></p>
+        <p>Hi! I'm <strong>Emiliana Lantano</strong>, a 4th year BS Computer Engineering student at SJTCP.</p>
+        <h3>Hobbies</h3>
+        <ul style="list-style:none; padding:0;">
+            <li>• Watching movies</li>
+            <li>• Listening to music</li>
+            <li>• Coding projects</li>
+            <li>• Exploring new technologies</li>
+        </ul>
+        <h3>Motto</h3>
+        <p>"Keep moving forward, no matter how small the step."</p>
+        <h3>Favorite Movie</h3>
+        <p>Drama, Romance, and Inspirational Movies</p>
+        <h3>Favorite Music</h3>
+        <p>Pop, OPM, and Acoustic</p>
+    </section>
+
+    <section id="contact" style="display:none; width:80%; max-width:600px; margin:50px auto; background:white; padding:25px; border-radius:12px; box-shadow:0 3px 8px rgba(0,0,0,0.15); text-align:left;">
+        <h2>Contact Me</h2>
+        <p><strong>Contact Me:</strong></p>
+        <p><strong>Email:</strong> emilianalantano458@gmail.com</p>
+        <p><strong>Phone Number:</strong> 09764674248</p>
+        <p><strong>Address:</strong> Ibong Pilak St., Brgy. Sta. Monica, Novaliches, Quezon City</p>
+    </section>
+<script>
+        // Show About section only when clicking About Me
+        document.querySelector('a[href="#about"]').addEventListener('click', function() {
+            document.getElementById('about').style.display = 'block';
+            document.getElementById('contact').style.display = 'none';
+        });
+
+        // Show Contact section only when clicking Contact Me
+        document.querySelector('a[href="#contact"]').addEventListener('click', function() {
+            document.getElementById('contact').style.display = 'block';
+            document.getElementById('about').style.display = 'none';
+        });
+    </script>
+</body>
+</html>
